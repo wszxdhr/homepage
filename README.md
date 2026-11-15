@@ -1,5 +1,7 @@
 # 个人主页
 
+bash grab.sh  # fetch runtime deps
+
 ## Project setup
 ```
 npm install

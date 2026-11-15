@@ -12,7 +12,8 @@
     "deploy": "pm2 deploy pm2.json production",
     "deploy:qiniu": "node qiniuUpload.js",
     "lint": "vue-cli-service lint",
-    "test:unit": "vue-cli-service test:unit"
+    "test:unit": "vue-cli-service test:unit",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "dependencies": {
     "axios": "^0.21.1",
